@@ -1,0 +1,22 @@
+### Listar todos os chamados
+GET http://localhost:5000/api/chamado/listar
+
+### Cadastrar um novo chamado
+POST http://localhost:5000/api/chamado/cadastrar
+Content-Type: application/json
+
+{
+    "descricao": "testE234"
+}
+
+### Alterar desccrição
+PATCH  http://localhost:5000/api/chamado/alterar/7
+
+
+###listar não resolvidos
+GET http://localhost:5000/api/chamado/naoresolvidos
+
+ 
+
+### LISTAR fechados
+GET http://localhost:5000/api/chamado/resolvidos
